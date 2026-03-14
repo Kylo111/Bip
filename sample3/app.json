@@ -1,0 +1,86 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 21906,
+    "appName": "Watch Wake",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "zepp",
+    "description": "Simple wake trigger that sends payload to backend via Side Service"
+  },
+  "permissions": [
+    "data:os.device.info",
+    "device:os.local_storage",
+    "data:user.hd.heart_rate",
+    "data:user.hd.step",
+    "device:os.battery",
+    "device:os.ble",
+    "device:os.settings",
+    "device:os.bg_service",
+    "device:os.alarm",
+    "data:os.health.sleep_status",
+    "data:user.hd.pai",
+    "data:user.hd.stress",
+    "data:user.hd.blood_oxygen",
+    "data:user.sport.history",
+    "data:user.hd.sleep",
+    "data:user.hd.workout",
+    "event:os.health.wear_status",
+    "event:os.health.sleep_status"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "4.0",
+      "target": "4.0",
+      "minVersion": "4.0"
+    }
+  },
+  "designWidth": 390,
+  "targets": {
+    "common": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/prefix-selection",
+            "page/clear-confirm"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        },
+        "app-service": {
+          "services": [
+            "app-service/index"
+          ]
+        },
+        "app-event": {
+          "path": "app-service/index"
+        }
+      },
+      "platforms": [
+        {
+          "st": "r",
+          "dw": 480
+        },
+        {
+          "st": "s",
+          "dw": 390
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Watch Wake"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

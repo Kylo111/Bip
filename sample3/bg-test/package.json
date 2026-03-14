@@ -1,0 +1,11 @@
+{
+    "name": "bg-alarm-test",
+    "version": "1.0.0",
+    "description": "Minimal background alarm + BLE test for Amazfit Bip 6",
+    "private": true,
+    "scripts": {
+        "build": "zeus build",
+        "preview": "zeus preview"
+    },
+    "devDependencies": {}
+}
