@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2015",
+    "module": "commonjs",
+    "checkJs": false,
+    "baseUrl": ".",
+    "paths": {
+      "@zos/*": ["./node_modules/@zos/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}

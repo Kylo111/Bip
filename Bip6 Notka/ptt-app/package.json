@@ -1,0 +1,14 @@
+{
+  "name": "ptt-app",
+  "version": "1.0.0",
+  "description": "Push-To-Talk application for ZeppOS",
+  "main": "app.js",
+  "scripts": {
+    "dev": "zeus dev",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  },
+  "keywords": ["zeppos", "ptt", "push-to-talk"],
+  "author": "",
+  "license": "MIT"
+}

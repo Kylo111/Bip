@@ -1,0 +1,13 @@
+{
+  "name": "ptt-app",
+  "version": "1.0.0",
+  "description": "Push-To-Talk Application for Amazfit Bip 6",
+  "main": "page/index.js",
+  "scripts": {
+    "build": "zeus dev",
+    "deploy": "./deploy.sh"
+  },
+  "keywords": ["zepp", "ptt", "amazfit"],
+  "author": "",
+  "license": "MIT"
+}

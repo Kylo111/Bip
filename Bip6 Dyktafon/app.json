@@ -1,0 +1,65 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 1000001,
+    "appName": "PTT App",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "zepp",
+    "description": "Push-To-Talk Application"
+  },
+  "permissions": [
+    "device:os.device.info",
+    "device:hardware.recorder",
+    "data:user.hd.step",
+    "data:user.hd.heart_rate",
+    "device:os.geolocation",
+    "device:os.fs"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "target": "1.0.1",
+      "minVersion": "1.0.0"
+    }
+  },
+  "targets": {
+    "390x450-bip6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "bip6",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "bip6",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "bip6",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "PTT App"
+    },
+    "pl-PL": {
+      "appName": "Aplikacja PTT"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

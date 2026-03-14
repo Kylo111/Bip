@@ -1,0 +1,82 @@
+═══════════════════════════════════════════════════════════════
+  APLIKACJA PTT DLA AMAZFIT BIP 6 - GOTOWA!
+═══════════════════════════════════════════════════════════════
+
+✅ Aplikacja została zbudowana pomyślnie!
+📦 Plik: dist/1000001-PTT_App-1.0.0-*.zab
+
+───────────────────────────────────────────────────────────────
+  PROBLEM: ZeppPlayer ma zepsute UI (puste menu)
+  ROZWIĄZANIE: Użyj jednej z poniższych metod
+───────────────────────────────────────────────────────────────
+
+╔═══════════════════════════════════════════════════════════╗
+║ METODA 1: QR CODE - Instalacja na prawdziwym zegarku     ║
+║ (NAJŁATWIEJSZA - ZALECANA)                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+1. W terminalu wpisz:
+   
+   zeus preview
+
+2. Wybierz target: 390x450-bip6
+
+3. Zeskanuj wyświetlony QR code aplikacją Zepp na telefonie:
+   - Otwórz aplikację Zepp
+   - Przejdź do: Profil → [Twój zegarek] → Tryb deweloperski
+   - Zeskanuj kod QR
+   - Aplikacja zainstaluje się na zegarku!
+
+╔═══════════════════════════════════════════════════════════╗
+║ METODA 2: Pobierz oficjalny Zepp OS Simulator            ║
+╚═══════════════════════════════════════════════════════════╝
+
+1. Pobierz symulator:
+   https://docs.zepp.com/docs/guides/tools/simulator/download/
+
+2. Zainstaluj i uruchom
+
+3. W terminalu wpisz:
+   
+   zeus dev
+
+4. Aplikacja zainstaluje się automatycznie
+
+╔═══════════════════════════════════════════════════════════╗
+║ METODA 3: Ręczna instalacja pliku .zab                   ║
+╚═══════════════════════════════════════════════════════════╝
+
+Jeśli masz dostęp do innego emulatora lub narzędzia:
+
+1. Znajdź plik: dist/1000001-PTT_App-1.0.0-*.zab
+
+2. Załaduj go do emulatora/narzędzia
+
+───────────────────────────────────────────────────────────────
+  CO ROBI APLIKACJA PTT?
+───────────────────────────────────────────────────────────────
+
+✓ Przyciski "DANE" i "POTWIERDŹ" - włączają dodatkowe funkcje
+✓ Nagrywanie audio - naciśnij i przytrzymaj fizyczny przycisk
+✓ Zbieranie GPS - gdy "DANE" włączone
+✓ Wysyłanie przez BLE - automatycznie po zwolnieniu przycisku
+✓ Progress bar - pokazuje postęp wysyłania
+✓ Statusy: Ready → Recording → Sending → Sent
+
+───────────────────────────────────────────────────────────────
+  PLIKI W PROJEKCIE
+───────────────────────────────────────────────────────────────
+
+./deploy.sh                  - Budowanie projektu
+./install_via_bridge.sh      - Próba instalacji przez Bridge
+dist/*.zab                   - Zbudowana aplikacja
+app.json                     - Konfiguracja
+page/index.js                - Kod aplikacji
+assets/390x450-bip6/icon.png - Ikona
+
+═══════════════════════════════════════════════════════════════
+  ZALECENIE: Użyj METODY 1 (QR Code)
+═══════════════════════════════════════════════════════════════
+
+To najszybszy sposób na przetestowanie aplikacji na prawdziwym
+zegarku Amazfit Bip 6!

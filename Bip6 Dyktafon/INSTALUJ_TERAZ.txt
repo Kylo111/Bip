@@ -1,0 +1,59 @@
+╔══════════════════════════════════════════════════════════════╗
+║  INSTALACJA APLIKACJI PTT - KROK PO KROKU                    ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ Aplikacja została zbudowana pomyślnie!
+
+┌──────────────────────────────────────────────────────────────┐
+│ METODA: Zeus Bridge (ZALECANA - działa bez UI)              │
+└──────────────────────────────────────────────────────────────┘
+
+KROK 1: Uruchom skrypt
+───────────────────────
+W tym terminalu wpisz:
+
+    ./install_via_bridge.sh
+
+KROK 2: Połącz się z emulatorem
+────────────────────────────────
+Gdy zobaczysz prompt "bridge>", wpisz:
+
+    connect
+
+KROK 3: Wybierz urządzenie
+───────────────────────────
+Użyj strzałek ↑↓ aby wybrać urządzenie z listy
+Naciśnij ENTER aby potwierdzić
+
+KROK 4: Zainstaluj aplikację
+─────────────────────────────
+Wpisz:
+
+    install
+
+Aplikacja zostanie automatycznie zbudowana i zainstalowana!
+
+KROK 5: Sprawdź w ZeppPlayer
+─────────────────────────────
+Otwórz przeglądarkę: http://127.0.0.1:3195
+Aplikacja "PTT App" powinna być widoczna na ekranie zegarka
+
+KROK 6: Wyjdź z Zeus Bridge
+────────────────────────────
+Wpisz:
+
+    exit
+
+┌──────────────────────────────────────────────────────────────┐
+│ ALTERNATYWNA METODA: QR Code (dla prawdziwego zegarka)      │
+└──────────────────────────────────────────────────────────────┘
+
+Jeśli chcesz zainstalować na prawdziwym zegarku:
+
+    zeus preview
+
+Zeskanuj kod QR aplikacją Zepp na telefonie
+
+╔══════════════════════════════════════════════════════════════╗
+║  GOTOWE! Aplikacja PTT jest zainstalowana                    ║
+╚══════════════════════════════════════════════════════════════╝
